@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Landing Page Optimization Tool (Mobile Screenshot Audit)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+      color: #203a43;
+    }
+
+    .subtitle {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #555;
+      font-size: 15px;
+    }
+
+    form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    label {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .full-width {
+      grid-column: 1 / -1;
+    }
+
+    .file-box {
+      border: 2px dashed #ccc;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .file-box:hover {
+      border-color: #203a43;
+    }
+
+    .file-box input {
+      display: none;
+    }
+
+    .submit-btn {
+      grid-column: 1 / -1;
+      background: #203a43;
+      color: #fff;
+      padding: 14px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .submit-btn:hover {
+      background: #2c5364;
+    }
+
+    .note {
+      text-align: center;
+      font-size: 13px;
+      color: #666;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Landing Page Optimization Tool</h1>
+    <p class="subtitle">Mobile Screenshot Audit to improve conversions & UX</p>
+
+    <form id="auditForm">
+
+      <div>
+        <label>Business Model</label>
+        <input type="text" placeholder="e.g. SaaS, E-commerce, Service" required>
+      </div>
+
+      <div>
+        <label>Website URL</label>
+        <input type="url" placeholder="https://example.com" required>
+      </div>
+
+      <div>
+        <label>Targeted Region</label>
+        <input type="text" placeholder="e.g. India, USA, Global">
+      </div>
+
+      <div>
+        <label>B2B or B2C</label>
+        <select required>
+          <option value="">Select</option>
+          <option>B2B</option>
+          <option>B2C</option>
+        </select>
+      </div>
+
+      <div>
+        <label>Target Audience</label>
+        <input type="text" placeholder="e.g. Startup founders, Students">
+      </div>
+
+      <div>
+        <label>Primary Keywords</label>
+        <input type="text" placeholder="e.g. landing page optimization, CRO">
+      </div>
+
+      <div class="full-width">
+        <label>Mobile Full-Page Screenshot</label>
+        <label class="file-box">
+          Click to upload screenshot
+          <input type="file" accept="image/*" required>
+        </label>
+      </div>
+
+      <div class="full-width">
+        <label>Competitor Website (Optional)</label>
+        <input type="url" placeholder="https://competitor.com">
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Submit for Audit
+      </button>
+
+    </form>
+
+    <p class="note">
+      Your data is secure. We use it only for landing page optimization analysis.
+    </p>
+  </div>
+
+  <script>
+    document.getElementById("auditForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Your audit request has been submitted successfully!");
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
